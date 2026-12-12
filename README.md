@@ -32,6 +32,7 @@ I build scalable, product-focused applications across the full stack, from respo
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 
 **Frontend**
 
@@ -70,13 +71,19 @@ I build scalable, product-focused applications across the full stack, from respo
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sarthak03dot&theme=github-compact&hide_border=true" alt="GitHub activity graph" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sarthak03dot/sarthak03dot/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sarthak03dot/sarthak03dot/output/github-snake.svg" />
+    <img src="https://raw.githubusercontent.com/sarthak03dot/sarthak03dot/output/github-snake.svg" alt="Animated GitHub contribution graph" />
+  </picture>
 </div>
 
 ## Competitive Programming
 
 - Primary practice platform: [LeetCode](https://leetcode.com/sarthak03dot)
 - Codeforces: [Profile](https://codeforces.com/profile/sarthakankshawebjvb)
+
+[![Codeforces Stats](https://codeforces-readme-stats.vercel.app/api/card?username=sarthakankshawebjvb&theme=city_lights&disable_animations=false&show_icons=true&force_username=true)](https://codeforces.com/profile/sarthakankshawebjvb)
 
 <div align="center">
   <a href="https://leetcode.com/sarthak03dot">
