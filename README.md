@@ -4,7 +4,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white)](https://sarthak03dot-portfolio.onrender.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sarthak03dot)
-[![Resume](https://img.shields.io/badge/Resume-EA4335?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1FKXfsvZEBtekCqDdUS1IWJij9PyWXH5v/view?usp=drive_link)
+[![Resume](https://img.shields.io/badge/Resume-EA4335?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1cCbylbaNeToQywCGAk1fXxX3UpHrZDrq/view)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sarthak03december@gmail.com)
 
 I build scalable, product-focused applications across the full stack, from responsive frontends and robust APIs to AI-powered workflows and cloud deployments. I enjoy turning ambiguous problems into clean, reliable software.
