@@ -70,13 +70,7 @@ I build scalable, product-focused applications across the full stack, from respo
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=sarthak03dot&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
 </div>
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sarthak03dot/sarthak03dot/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sarthak03dot/sarthak03dot/output/github-snake.svg" />
-    <img src="https://raw.githubusercontent.com/sarthak03dot/sarthak03dot/output/github-snake.svg" alt="Animated GitHub contribution graph" />
-  </picture>
-</div>
+[![sarthak03dot's GitHub activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sarthak03dot&bg_color=000000&title_color=ffffff&line=ffffff&color=ffffff&area_color=5f585f&point=fe9a9a&area=true&hide_border=true&height=430&radius=6&hide_title=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 ## Competitive Programming
 
