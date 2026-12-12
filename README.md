@@ -74,14 +74,15 @@ I build scalable, product-focused applications across the full stack, from respo
 
 ## Competitive Programming
 
-- Primary practice platform: [LeetCode](https://leetcode.com/sarthak03dot)
-- Codeforces: [Profile](https://codeforces.com/profile/sarthakankshawebjvb)
-
-[![Codeforces Stats](https://codeforces-readme-stats.vercel.app/api/card?username=sarthakankshawebjvb&theme=city_lights&disable_animations=false&show_icons=true&force_username=true)](https://codeforces.com/profile/sarthakankshawebjvb)
+Practice on [Codeforces](https://codeforces.com/profile/sarthakankshawebjvb) · [LeetCode](https://leetcode.com/sarthak03dot)
 
 <div align="center">
+  <a href="https://codeforces.com/profile/sarthakankshawebjvb">
+    <img src="https://codeforces-readme-stats.vercel.app/api/card?username=sarthakankshawebjvb&amp;theme=city_lights&amp;disable_animations=false&amp;show_icons=true&amp;force_username=true" alt="Codeforces statistics for sarthakankshawebjvb" width="420" />
+  </a>
+  <br />
   <a href="https://leetcode.com/sarthak03dot">
-    <img src="https://leetcard.jacoblin.cool/sarthak03dot?theme=dark&font=Karma&ext=contest" alt="LeetCode stats" />
+    <img src="https://leetcard.jacoblin.cool/sarthak03dot?theme=dark&amp;font=Karma&amp;ext=contest" alt="LeetCode statistics for sarthak03dot" width="420" />
   </a>
 </div>
 
