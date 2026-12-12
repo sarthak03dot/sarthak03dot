@@ -18,6 +18,7 @@ I build scalable, product-focused applications across the full stack, from respo
 
 | Project | What it does | Stack |
 |---|---|---|
+| [Portfolio](https://sarthak03dot-portfolio.onrender.com/) | My personal website and project showcase. | Web |
 | [AI Knowledge Assistant](https://github.com/sarthak03dot/AI-Knowledge-Assistant) | Production-grade RAG assistant with document ingestion, vector search, multi-provider AI, authentication, and cloud storage. | React, TypeScript, Node.js, MongoDB, Qdrant |
 | [AI Interview Automate](https://github.com/sarthak03dot/AI-Interview-Automate) | AI-powered mock interview platform with realistic questions and detailed answer feedback. | React, TypeScript, AI APIs |
 | [Studify](https://github.com/sarthak03dot/Studify) | Mobile learning and portfolio platform for students and developers. | React Native, TypeScript |
