@@ -1,194 +1,96 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=73F70D&width=435&lines=Hi+👋,+I'm+Sarthak+Singh;Full+Stack+Developer;AI+%26+SaaS+Enthusiast)](https://git.io/typing-svg)
-```text
-╭───────────────────────────────────────────────────────────────────────────────╮
-│ ========================++++++++++++++++++++++++++++++++++++++++=+=========== │
-│ ++++++++==================================++==++++++++++++====+++++++++++++++ │
-│ +++++++=======================++==++++=========+++++==+=+++=+++++++++**++++++ │                                                          
-│ =======================+++++==--    .      .  -==++++++++++++++++++++++++++++ │
-│ ========================-.               .   .      .-=--=+++++++++++++++++++ │
-│ ==++============++++++-                                 .:=:=++++***+++++++++ │
-│ =+++++====+++++++++++-                          ..         --=+++++++++++++++ │
-│ ==+====+++++++++**++                        .              ..++++*****##***** │
-│ ==++++++++++++++**+                                        .++***##########** │
-│ ++++++++++++++++++:                                         ++*###########*** │
-│ ++++++++++++++++++:                  ...  :::::::::.       . *############*** │
-│ +++++++=======++++-            .. .::--::--========--.    :=:****########**** │
-│ ===================          .:::::--=--===+++++====--:   +*****##########*** │
-│ ===================:       .::::---===+=+++++++++++==--  *################*** │
-│ ====================      :-------=-==+++++*****+++==-- +################**** │
-│ =======+++++++++++=:     .---:....      :-=+++++++++====#################***+ │
-│ ===+++++++++++*++=::-:   :---:::        .:-===-.       ########***#####***+++ │    
-│ =+++++++++++++**+-::-:-  ----:....  --  ..-++=      .:-**************##****** │      
-│ =++++++++=++*****+.-..: :---------:::::::-=+*+...  =..+**************#****+++ │
-│ +***###**+**######:-.-- .--=====+++=+======+*++=-::--=+***********######**+++ │
-│ **#######**#######*:--:  :--==++++++++=-=++***++++++++*#******###########**++ │
-│ *########**########+---  .:---=++++++=-=====+++++**+++####################*++ │
-│ **######***########**+=   .:--===+++++-..:.....=+++++=###################**++ │
-│ **######****######****=     .:-===-:-:.    .  .=++==-+********##########**+++ │ 
-│ **#####**+**#####***+*+:      :--    ..  .:-.  ..:=:.*******############**+++ │
-│ +**####**++**####***+*+:       :. :::..:----::    . +******#############**+++ │
-│ +***##***+**######**+*=-.        .:------------:   =********############***++ │
-│ +********+**######**+.:::.        .:::.     ...   =**********########*****+++ │
-│ +******+++**#####**+== .::.        ....     ..   =***********************++++ │
-│ +******+++**#####*+=====.::.                    +*****************+++++*+++++ │
-│ +********+***####+==+=====-..                  +************+++++++++++++++++ │
-│ ++*******+****##*+++++=+=====-               :***************++++++++++*+++++ │
-│ ==+******++**+++=-++++++++=====-:         . -****************+++++++++****+++ │
-│ ==++**********++++=.+++++++======--: ....:  =++************++++++++++*****+++ │
-│ =+++*************+++=.++++++++========.... :++*********++++++====+++++***++== │
-│ ==******************++-.++++++++++=+++++. :=++*******+++=++++====+++========= │
-│ **********************++= +++++++++++++.--:. +***+++++++++++===-====-:::::-== │
-│ ***********************+*+=:+++++++++=         **++++++**+++==------:.....:-- │
-│ ***************************++=++++++     .=:   :****++++++++=++====-:. .:-==- │
-│ ****************************+++:++=--.        -:-******======++++++==::-=++++ │
-│ ******************************++==+++=::      -*+********:..::-------..:-===- │
-│ *******************************+++++++=-.   .  ************-................. │
-│ **********************************+++++-:      =************=:............... │
-│ *++*******++*************************+++: :    :*************=--::::::....... │
-╰───────────────────────────────────────────────────────────────────────────────╯
-```
-</div>
+# Hi, I'm Sarthak Singh 👋
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sarthak03dot&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-</p>
+**Full-stack developer · AI & SaaS builder · Competitive programmer**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sarthak03dot/sarthak03dot/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sarthak03dot/sarthak03dot/output/github-snake.svg" />
-  <img alt="github contribution snake" src="https://raw.githubusercontent.com/sarthak03dot/sarthak03dot/output/github-snake.svg" />
-</picture>
+[![Portfolio](https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white)](https://sarthak03dot-portfolio.onrender.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sarthak03dot)
+[![Resume](https://img.shields.io/badge/Resume-EA4335?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1FKXfsvZEBtekCqDdUS1IWJij9PyWXH5v/view?usp=drive_link)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sarthak03december@gmail.com)
 
----
+I build scalable, product-focused applications across the full stack, from responsive frontends and robust APIs to AI-powered workflows and cloud deployments. I enjoy turning ambiguous problems into clean, reliable software.
 
-## 🌟 About Me
+- Software Engineer at **75Way Technologies**
+- B.Tech in Computer Science & Engineering, batch of 2026
+- Based in **Ghaziabad, India**
+- Current interests: **RAG systems, agentic AI, SaaS, and developer tooling**
 
-I'm a passionate **Full Stack Developer** and competitive programmer building scalable **AI and SaaS products**. I love turning complex problems into elegant solutions and contributing to open-source projects.
+## Featured Projects
 
-- 👨‍💻 **Role:** Software Engineer @ [75Way](https://75way.com)
-- 🎓 **Education:** B.Tech in Computer Science & Engineering (Batch 2026)
-- 📍 **Location:** Ghaziabad, India
-- 🚀 **Focus:** Building AI-powered SaaS applications and scalable web solutions
-- 🏗️ **First Project:** [TripTales](https://triptales-dot.onrender.com) – A full-stack traveling & social platform
-- 📫 **Email:** [sarthak03december@gmail.com](mailto:sarthak03december@gmail.com)
+| Project | What it does | Stack |
+|---|---|---|
+| [AI Knowledge Assistant](https://github.com/sarthak03dot/AI-Knowledge-Assistant) | Production-grade RAG assistant with document ingestion, vector search, multi-provider AI, authentication, and cloud storage. | React, TypeScript, Node.js, MongoDB, Qdrant |
+| [AI Interview Automate](https://github.com/sarthak03dot/AI-Interview-Automate) | AI-powered mock interview platform with realistic questions and detailed answer feedback. | React, TypeScript, AI APIs |
+| [Studify](https://github.com/sarthak03dot/Studify) | Mobile learning and portfolio platform for students and developers. | React Native, TypeScript |
+| [Backend Doctor](https://github.com/sarthak03dot/backend-doctor) | Diagnostic tool for auditing Node.js backends and identifying startup risks. | Node.js, TypeScript |
+| [TripTales](https://github.com/sarthak03dot/PROJECT-TOURISTER) | Travel discovery and experience-sharing platform. | MERN, EJS |
 
----
+## Tech Stack
 
-## 💼 Tech Stack
+**Languages**
 
-### **Frontend Development**
-![JavaScript](https://img.shields.io/badge/-JavaScript-black?style=flat-square&logo=javascript)
-![TypeScript](https://img.shields.io/badge/-TypeScript-black?style=flat-square&logo=typescript)
-![React](https://img.shields.io/badge/-React-black?style=flat-square&logo=react)
-![Next.js](https://img.shields.io/badge/-Next.js-black?style=flat-square&logo=Next.js)
-![Vite](https://img.shields.io/badge/-Vite-black?style=flat-square&logo=vite)
-![Redux](https://img.shields.io/badge/-Redux-black?style=flat-square&logo=Redux)
-![Tailwind CSS](https://img.shields.io/badge/-Tailwind%20CSS-black?style=flat-square&logo=tailwind-css)
-![Material-UI](https://img.shields.io/badge/-Material%20UI-black?style=flat-square&logo=material-ui)
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-black?style=flat-square&logo=bootstrap)
-![HTML5](https://img.shields.io/badge/-HTML5-black?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-black?style=flat-square&logo=css3)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 
-### **Backend Development**
-![Node.js](https://img.shields.io/badge/-Node.js-black?style=flat-square&logo=Node.js)
-![Express.js](https://img.shields.io/badge/-Express-black?style=flat-square&logo=expressjs)
-![Python](https://img.shields.io/badge/-Python-black?style=flat-square&logo=python)
-![FastAPI](https://img.shields.io/badge/-FastAPI-black?style=flat-square&logo=fastapi)
-![Spring%20Boot](https://img.shields.io/badge/-Spring%20Boot-black?style=flat-square&logo=spring-boot)
+**Frontend**
 
-### **Databases & APIs**
-![MongoDB](https://img.shields.io/badge/-MongoDB-black?style=flat-square&logo=mongodb)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-black?style=flat-square&logo=postgresql)
-![MySQL](https://img.shields.io/badge/-MySQL-black?style=flat-square&logo=mysql)
-![Firebase](https://img.shields.io/badge/-Firebase-black?style=flat-square&logo=firebase)
-![Socket.io](https://img.shields.io/badge/-Socket.io-black?style=flat-square&logo=socket.io)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
 
-### **DevOps & Tools**
-![Git](https://img.shields.io/badge/-Git-black?style=flat-square&logo=git)
-![GitHub](https://img.shields.io/badge/-GitHub-black?style=flat-square&logo=github)
-![Docker](https://img.shields.io/badge/-Docker-black?style=flat-square&logo=docker)
-![Render](https://img.shields.io/badge/-Render-black?style=flat-square&logo=render)
-![Vercel](https://img.shields.io/badge/-Vercel-black?style=flat-square&logo=vercel)
-![Netlify](https://img.shields.io/badge/-Netlify-black?style=flat-square&logo=netlify)
+**Backend & APIs**
 
----
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white)
 
-## 🎯 Competitive Programming
+**Data & Infrastructure**
 
-<table>
-  <tr>
-    <td align="center">
-      <h4>🏆 Codeforces</h4>
-      <img src="https://codeforces-readme-stats.vercel.app/api/card?username=sarthakankshawebjvb&theme=dark&show_icons=true" alt="CodeForces Stats" width="280"/>
-    </td>
-    <td align="center">
-      <h4>💻 LeetCode</h4>
-      <img src="https://leetcode.card.workers.dev/sarthak03dot?theme=dark&font=baloo&extension=null" alt="LeetCode Stats" width="280"/>
-    </td>
-  </tr>
-</table>
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
----
-
-## 🎨 Featured Projects
-
-### [TripTales](https://triptales-dot.onrender.com)
-A full-stack social platform for travelers to share experiences and discover destinations.
-- **Tech:** React, Node.js, Express, MongoDB, Socket.io
-- **Features:** Real-time messaging, image uploads, user profiles, travel feeds
-
----
-
-## 📊 GitHub Analytics
+## GitHub Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sarthak03dot&theme=merko" alt="Activity Graph" />
+  <img src="https://github-readme-stats.vercel.app/api?username=sarthak03dot&show_icons=true&hide_border=true&theme=transparent" alt="Sarthak's GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarthak03dot&layout=compact&hide_border=true&theme=transparent" alt="Top languages" />
 </div>
 
----
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sarthak03dot&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
+</div>
 
-## 🤝 Connect With Me
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sarthak03dot&theme=github-compact&hide_border=true" alt="GitHub activity graph" />
+</div>
+
+## Competitive Programming
+
+- Primary practice platform: [LeetCode](https://leetcode.com/sarthak03dot)
+- Codeforces: [Profile](https://codeforces.com/profile/sarthakankshawebjvb)
+
+<div align="center">
+  <a href="https://leetcode.com/sarthak03dot">
+    <img src="https://leetcard.jacoblin.cool/sarthak03dot?theme=dark&font=Karma&ext=contest" alt="LeetCode stats" />
+  </a>
+</div>
+
+## Let’s Connect
+
+Open to collaborations on AI products, SaaS platforms, developer tools, and full-stack systems.
+
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/sarthak03dot)
+[![Linktree](https://img.shields.io/badge/Linktree-39E09B?style=for-the-badge&logo=linktree&logoColor=white)](https://linktr.ee/sarthak03dot)
 
 <p align="center">
-  <a href="mailto:sarthak03december@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-D14836.svg?style=for-the-badge&logo=Gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://linkedin.com/in/sarthak03dot" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5.svg?style=for-the-badge&logo=LinkedIn&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://github.com/sarthak03dot" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717.svg?style=for-the-badge&logo=GitHub&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://instagram.com/sarthak03dot" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" alt="Instagram"/>
-  </a>
-  <a href="https://linktr.ee/sarthak03dot" target="_blank">
-    <img src="https://img.shields.io/badge/Linktree-39E09B.svg?style=for-the-badge&logo=Linktree&logoColor=white" alt="Linktree"/>
-  </a>
-</p>
-
----
-
-## 📚 Additional Links
-
-- 📄 **[Resume](https://drive.google.com/file/d/1FKXfsvZEBtekCqDdUS1IWJij9PyWXH5v/view?usp=drive_link)** – Check out my professional experience
-- 🌐 **[Portfolio](https://sarthak03dot-portfolio.onrender.com)** – View my projects and work
-- 🔗 **[Linktree](https://linktr.ee/sarthak03dot)** – All my links in one place
-
----
-
-<p align="center">
-  <img src="https://media3.giphy.com/media/ln7z2eWriiQAllfVcn/200w.webp" width="80">
-  <img src="https://i.giphy.com/media/LMt9638dO8dftAjtco/200.webp" width="80">
-  <img src="https://i.giphy.com/media/eNAsjO55tPbgaor7ma/200w.webp" width="80">
-  <img src="https://i.giphy.com/media/KzJkzjggfGN5Py6nkT/200.webp" width="80">
-  <img src="https://i.giphy.com/media/IdyAQJVN2kVPNUrojM/200.webp" width="80">
-  <br><br>
-  <sub>Made with ❤️ by Sarthak Singh</sub>
-</p>
-
----
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Roboto&size=14&duration=4000&pause=1000&color=73F70D&center=true&vCenter=true&width=500&lines=Thanks+for+visiting+my+profile!;Let's+build+something+amazing+together+🚀" alt="Closing message" />
+  <sub>Always learning. Always building. <b>Let’s build something meaningful.</b></sub>
 </p>
